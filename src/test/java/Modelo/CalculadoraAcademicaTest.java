@@ -32,6 +32,7 @@ public class CalculadoraAcademicaTest {
         String estado = calc.determinarAprobacion(4.0);
 
         assertEquals("SI APRUEBA", estado);
+        System.out.println("este es mi otro cambio");
     }
 
     @Test
